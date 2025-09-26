@@ -1,0 +1,84 @@
+[
+  {
+    "title": "Recycle Bin Platform (Gainsight)",
+    "slug": "recycle-bin-platform",
+    "summary": "Centralized recovery for deleted entities with auditability.",
+    "stack": [
+      "Java",
+      "Spring Boot",
+      "PostgreSQL",
+      "Redis",
+      "Kubernetes"
+    ],
+    "challenges": "Safely restore entities and relationships without data loss.",
+    "solution": "Versioned soft-deletes with recovery flows, RBAC, and audit logs.",
+    "outcome": "Reduced support tickets; accelerated recovery time for customers."
+  },
+  {
+    "title": "Kinesis \u2192 Kafka Migration (Lookout MES)",
+    "slug": "kinesis-to-kafka",
+    "summary": "Planned and executed migration to Kafka with dual-write cutover.",
+    "stack": [
+      "Kafka",
+      "Scala/Play",
+      "AWS",
+      "CI/CD"
+    ],
+    "challenges": "Zero data loss, coordinate with Data Eng, rollback friendly.",
+    "solution": "Dual-write, dedupe logic, precise cutover, observability.",
+    "outcome": "Safer, scalable event backbone with clear rollback path."
+  },
+  {
+    "title": "Datadog PostgreSQL Monitoring Automation",
+    "slug": "datadog-postgres-automation",
+    "summary": "Codified agent config and secrets resolution for repeatable setup.",
+    "stack": [
+      "Bash",
+      "YAML",
+      "AWS Secrets Manager",
+      "Datadog Agent"
+    ],
+    "challenges": "Manual drift across envs; error-prone onboarding.",
+    "solution": "Templated YAML + script to resolve secrets and restart agent.",
+    "outcome": "Faster onboarding, fewer manual errors, consistent visibility."
+  },
+  {
+    "title": "RDS/Aurora Cost & Performance Optimization",
+    "slug": "rds-aurora-optimization",
+    "summary": "Right-sizing & serverless evaluation with runbooks and snapshots.",
+    "stack": [
+      "AWS RDS/Aurora",
+      "Terraform/Spinnaker",
+      "Datadog/Oodle"
+    ],
+    "challenges": "Balance performance, cost, and reliability safely.",
+    "solution": "Snapshots, staged downsizing, monitoring gates, rollback plan.",
+    "outcome": "Documented savings and stable performance post-changes."
+  },
+  {
+    "title": "AI-Powered Blog Generation Tool",
+    "slug": "ai-blog-tool",
+    "summary": "Content generator for freelancers & YouTubers (MVP)",
+    "stack": [
+      "React (planned)",
+      "Backend services",
+      "Prompt tooling"
+    ],
+    "challenges": "Polished UX, monetization, secure trial limits.",
+    "solution": "Roadmap for landing page, auth, and payments.",
+    "outcome": "Foundation for a sellable product; next: React migration."
+  },
+  {
+    "title": "Code + Metadata Search with OpenSearch (POC)",
+    "slug": "opensearch-code-search",
+    "summary": "Index and query source code & metadata via hybrid queries.",
+    "stack": [
+      "OpenSearch",
+      "Java/Spring",
+      "Ingest pipelines"
+    ],
+    "challenges": "Model schema, hybrid search, auth to managed OpenSearch.",
+    "solution": "Structured index with class/file/language fields and APIs.",
+    "outcome": "Faster discovery of code artifacts during development."
+  }
+]
